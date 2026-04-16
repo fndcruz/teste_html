@@ -1,0 +1,239 @@
+.window
+    {
+    background: none repeat scroll 0 0 white;
+    color: #000000;
+    position: absolute;  
+    text-align:center;
+    font-weight:bold;
+    }
+#mask {position:absolute;
+z-index:9999;
+background-color:#000;
+display:none;
+}
+
+
+#boxes .window {
+position:absolute;
+width:950px;
+min-height:100px;
+height:auto;
+display:none;
+z-index:9999;
+background-color:#fff;
+padding: 0 0 15px !important;
+}
+.box_calendar TD {
+	width: 87px;
+	height: 36px;
+	background-color: #4E4E4E;
+	border-left: 2px solid #595959;
+	color: #fff;
+	
+	text-align: center;
+	padding-top: 24px;
+}
+.box_calendar_blue  {
+	
+}
+.box_calendar_blue TH {
+	width: 87px;
+	color: #fff;
+	
+	background-image: url(../img/escala/background-box-blue.png);
+	background-repeat: repeat-x;
+}
+
+.box_calendar_blue TH SPAN {
+	display: block;
+	color: #fff;
+	
+	font-weight: bold;
+}
+.box_calendar_pink {
+	
+}
+.box_calendar_pink TH {
+	width: 87px;
+	color: #fff;
+	background-image: url(../img/escala/background-box-pink.png);
+	background-repeat: repeat-x;
+}
+.box_calendar_pink TH SPAN {
+	display: block;
+	color: #fff;
+
+	font-weight: bold;
+}
+.box_calendar_inativo {
+	color: #616161!important;
+}
+.box_calendar_orange {
+
+}
+.box_calendar_orange TH {
+	width: 87px;
+	color: #fff;
+	background-image: url(../img/escala/background-box-orange.png);
+	background-repeat: repeat-x;
+}
+.box_calendar_green {
+
+}
+.box_calendar_green TH {
+	width: 87px;
+	color: #fff;
+	background-image: url(../img/escala/background-box-green.png);
+	background-repeat: repeat-x;
+}
+.box_calendar_orange SPAN {
+	display: block;
+	color: #fff;
+	font-size: 14px;
+	/*padding-bottom: 15px;*/
+	font-weight: bold;
+}
+
+
+
+
+ @-moz-document url-prefix() {
+ .box_calendar_blue TH{
+
+ height: 30px;
+
+}
+}
+
+ @-moz-document url-prefix() {
+ .box_calendar_blue TH SPAN{
+
+ margin-top:-20px;
+
+}
+}
+
+
+ @-moz-document url-prefix() {
+ .box_calendar_orange TH{
+
+ height: 30px;
+
+}
+}
+ @-moz-document url-prefix() {
+ .box_calendar_orange TH SPAN{
+
+ margin-top:-20px;
+
+}
+}
+
+ @-moz-document url-prefix() {
+ .box_calendar_pink TH{
+
+ height: 30px;
+
+}
+}
+
+ @-moz-document url-prefix() {
+ .box_calendar_pink TH SPAN{
+
+ margin-top:-20px;
+
+}
+}
+
+ @-moz-document url-prefix() {
+.box_calendar_green TH{
+
+ height: 30px!important;
+
+}
+}
+
+
+ @-moz-document url-prefix() {
+.box_calendar_green TH SPAN{
+
+
+ margin-top:-20px;
+
+}
+}
+
+.no_escale {
+	background-color: #fff!important;
+}
+
+.box_calendar_green SPAN {
+	display: block;
+	color: #fff;
+	font-size: 15px;
+	/*padding-bottom: 15px;*/
+	font-weight: bold;
+}
+.box_calendar_green I {
+	font-weight: bold;
+	margin-top: 14px;
+	display: block;
+	margin-right: 30px;
+}
+.align_2_sub_itens {
+	float: left;
+	text-align: left;
+	margin-left: 28px;
+	padding-right: 5px;
+}
+.text_align_left {
+	text-align: left;
+}
+.escala_residentes_meses {
+	width: 100%;
+	margin: auto;
+	margin-top: 30px;
+	padding-bottom: 30px;
+}
+.escala_residentes_meses LI {
+	float: left;
+	padding-right: 34px;
+}
+.escala_residentes_meses LI A {
+	font-family: myriad pro;
+	font-size: 15px;
+	color: #4C4C4C;
+	font-size: 18px;
+}
+.escala_residentes_meses LI A:Hover {
+	/*font-weight: bold;*/
+	color:#000;
+}
+.barra_titulo_residentes {
+	background-color: #32C08B;
+	height: 40px;
+}
+.barra_titulo_residentes H1 {
+	font-size: 18px!important;
+	color: #fff!important;
+	float: left!important;
+	padding: 0px!important;
+	width: 50px!important;
+	margin-top: 8px;
+}
+.barra_titulo_residentes UL {
+	float: right;
+	width: 170px;
+	font-size: 18px!important;
+	color: #fff!important;
+	margin-top: 11px;
+}
+.barra_titulo_residentes IMG {
+	float: left;
+	margin-right: 20px;
+}
+.ico_residente {
+	margin-top: 4px;
+	margin-left: 10px;
+	margin-right: 10px!important;
+}

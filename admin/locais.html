@@ -1,0 +1,843 @@
+
+
+<!DOCTYPE html>
+
+<!--[if IE 8]> <html lang="en" class="ie8"> <![endif]-->
+<!--[if IE 9]> <html lang="en" class="ie9"> <![endif]-->
+<!--[if !IE]><!--> <html lang="pt-br"> <!--<![endif]-->
+<!-- HEAD -->
+
+<head id="ctl00_Head1"><meta charset="utf-8" /><title>
+	
+	Administração GAMATHI TCMA - Localidades
+
+</title>
+<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+<meta name="description" />
+<meta content="Mosaddek" name="author" />
+
+<link href="areas/cms/content/assets/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+<link href="areas/cms/content/assets/bootstrap/css/bootstrap-responsive.min.css" rel="stylesheet" />
+<link href="areas/cms/content/assets/bootstrap/css/bootstrap-fileupload.css" rel="stylesheet" />
+<link href="areas/cms/content/assets/font-awesome/css/font-awesome.css" rel="stylesheet" />
+<link href="areas/cms/content/css/style.css" rel="stylesheet" />
+<link href="areas/cms/content/css/style-responsive.css" rel="stylesheet" />
+<link href="areas/cms/content/css/style-default.css" rel="stylesheet" />
+
+   <script src="areas/cms/content/js/jquery-1.8.3.min.js"></script>
+
+</head>
+<!--  HEAD -->
+<body class="fixed-top">
+   <!-- BEGIN HEADER -->
+   <div id="header" class="navbar navbar-inverse navbar-fixed-top">
+       <!-- BEGIN TOP NAVIGATION BAR -->
+       <div class="navbar-inner">
+           <div class="container-fluid">
+               <!--BEGIN SIDEBAR TOGGLE-->
+               <div class="sidebar-toggle-box hidden-phone">
+                   <div class="icon-reorder"></div>
+               </div>
+               <!--END SIDEBAR TOGGLE-->
+               <!-- BEGIN LOGO -->
+              
+              
+               <!-- END LOGO -->
+               <!-- BEGIN RESPONSIVE MENU TOGGLER -->
+               <a class="btn btn-navbar collapsed" id="main_menu_trigger" data-toggle="collapse" data-target=".nav-collapse">
+                   <span class="icon-bar"></span>
+                   <span class="icon-bar"></span>
+                   <span class="icon-bar"></span>
+                   <span class="arrow"></span>
+               </a>
+               <!-- END RESPONSIVE MENU TOGGLER -->
+               <div id="top_menu" class="nav notify-row">
+                   <!-- BEGIN NOTIFICATION -->
+                   <ul class="nav top-menu">
+                       <!-- BEGIN USER LOGIN DROPDOWN -->
+                       <div class="top-nav ">
+                   <ul class="nav pull-right top-menu" >
+                       <li class="dropdown">
+                           <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                               <span class="username"></span>
+                               <b class="caret"></b>
+                           </a>
+                           <ul class="dropdown-menu extended logout">
+                               <li><a href="#"><i class="icon-cog"></i> Meu dados</a></li>
+                               <li><a href="/#"><i class="icon-key"></i> Sair</a></li>
+                           </ul>
+                       </li>
+                       <!-- END USER LOGIN DROPDOWN -->
+                   </ul>
+                       <!-- END USER LOGIN DROPDOWN -->
+                   </ul>
+                   <!-- END TOP NAVIGATION MENU -->
+               </div>
+                   <!-- END TOP NAVIGATION MENU -->
+               </div>
+           </div>
+       </div>
+       <!-- END TOP NAVIGATION BAR -->
+   </div>
+   <!-- END HEADER -->
+        
+
+    <script type="text/javascript">
+        function idExcluir(campo) {
+            var _id = $(campo).attr('rel');
+            $('#campoId').val(_id);
+        }
+    </script>
+    <!-- BEGIN CONTAINER -->
+   <div id="container" class="row-fluid">
+      <!-- BEGIN SIDEBAR -->
+      <div class="sidebar-scroll">
+        <div id="sidebar" class="nav-collapse collapse">
+
+         <!-- BEGIN RESPONSIVE QUICK SEARCH FORM -->
+         <div class="navbar-inverse">
+            <form class="navbar-search visible-phone">
+               <input type="text" class="search-query" placeholder="Search" />
+            </form>
+         </div>
+         <!-- END RESPONSIVE QUICK SEARCH FORM -->
+        
+<!-- BEGIN SIDEBAR MENU -->
+          <ul class="sidebar-menu">
+              <li class="sub-menu active">
+                  <a class="" href="admin.html">
+                      <i class="icon-dashboard"></i>
+                      <span>Painel</span>
+                  </a>
+              </li>
+               <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class="icon-book"></i>
+                      <span>Notícias</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                  <li><a class="" href="noticias.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_noticias.html">Cadastrar</a></li>
+                  </ul>
+              </li>
+              <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class="icon-book"></i>
+                      <span>Clientes</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                  <li><a class="" href="clientes.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_clientes.html">Cadastrar</a></li>
+                  <li><a class="" href="imp_clientes.html">Importar</a></li>
+                  </ul>
+              </li>
+               <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class="icon-book"></i>
+                      <span>Feiras</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                    <li><a class="" href="feiras.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_feiras.html">Cadastrar</a></li>
+                  </ul>
+              </li>
+               <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class="icon-book"></i>
+                      <span>Produtos</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                    <li><a class="" href="produtos.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_produtos.html">Cadastrar</a></li>
+                  <li><a class="" href="imp_produtos.html">Importar</a></li>
+                  </ul>
+              </li>
+             
+              <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class="icon-reorder"></i>
+                      <span>Promotoras</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                       <li><a class="" href="promotoras.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_promotora.html">Cadastrar</a></li>
+                  </ul>
+              </li>
+               <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class="icon-file-alt"></i>
+                      <span>Localidade</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                       <li><a class="" href="locais.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_locais.html">Cadastrar</a></li>
+                  </ul>
+              </li>
+
+
+              <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class=" icon-tag"></i>
+                      <span>Banner</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                        <li><a class="" href="banners.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_banners.html">Cadastrar</a></li>
+                  </ul>
+              </li>
+               <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class=" icon-tag"></i>
+                      <span>Catalogos</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                       
+                         <li><a class="" href="catalogos.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_catalogos.html">Cadastrar</a></li>
+                     
+                  </ul>
+              </li>
+                 <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class=" icon-tag"></i>
+                      <span>Patrocinadores</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                       
+                         <li><a class="" href="patrocinador.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_patrocinador.html">Cadastrar</a></li>
+                     
+                  </ul>
+              </li>
+              
+               <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class="icon-cogs"></i>
+                      <span>FAQ</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                      <li><a class="" href="faq.html">Listar</a></li>
+                      <li><a class="" href="cad_faq.html">Cadastrar</a></li>
+                  </ul>
+              </li>
+                
+               <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class="icon-cogs"></i>
+                      <span>Usuários</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                            <li><a class="" href="usuario.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_usuario.html">Cadastrar</a></li>
+                  </ul>
+              </li>
+          </ul>
+         <!-- END SIDEBAR MENU -->
+
+      </div>
+      </div>
+      <!-- END SIDEBAR -->
+      <!-- BEGIN PAGE -->  
+      <div id="main-content">
+         <!-- BEGIN PAGE CONTAINER-->
+         <div class="container-fluid">
+            <!-- BEGIN PAGE HEADER-->   
+            <div class="row-fluid">
+               <div class="span12">
+                  
+                 <!-- BEGIN PAGE TITLE & BREADCRUMB-->
+                   <h3 class="page-title">
+                     Localidades
+                   </h3>
+                  <!-- <ul class="breadcrumb">
+                       <li>Texto                     
+                           <span class="divider">/</span>
+                       </li>
+                       <li>Texto
+                           <span class="divider">/</span>
+                       </li>
+                   </ul-->
+
+                   <!-- END PAGE TITLE & BREADCRUMB-->
+               </div>
+            </div>
+            <!-- END PAGE HEADER-->
+            <!-- BEGIN PAGE CONTENT-->
+            <div class="row-fluid">
+               
+            </div>
+   <div class="row-fluid">
+                 <div class="span12">
+                     <!-- BEGIN EXAMPLE TABLE widget-->
+                     <div class="widget green">
+                         <div class="widget-title">
+                             <h4><i class="icon-reorder"></i>FEchar menu lateral</h4>
+                         </div>
+                         <div class="widget-body">
+                             <div>
+                                 <div class="space15"></div>
+                                 <table class="table table-striped table-hover table-bordered" id="editable-sample">
+                                     <thead>
+                                     <tr>
+                                         <th>Nome</th>
+                                         <th>Ativo</th>
+                                         <th>Estado</th>
+                                         <th>Editar</th>
+                                         <th>Deletar</th>
+                                     </tr>
+                                     </thead>
+                                     <tbody>
+                                      
+                                     <tr class="">
+                                         <td>Transam&#233;rica Expo Center</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=1&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=1">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="1" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Expoville</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=2&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SC</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=2">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="2" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Centreventos Cau Hansen</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=5&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SC</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=5">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="5" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Centro de Conven&#231;&#245;es de Goi&#226;nia</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=7&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>GO</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=7">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="7" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Centro de Conven&#231;&#245;es do Cear&#225;</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=8&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>CE</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=8">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="8" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Centro de Conven&#231;&#245;es Rebou&#231;as</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=9&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=9">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="9" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Centro de Conven&#231;&#245;es Sul America</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=10&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>RJ</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=10">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="10" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Centro de Eventos da PU-CEPUC</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=11&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>RS</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=11">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="11" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Centro de Eventos do Pantanal</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=13&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>MT</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=13">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="13" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Centro de Exposi&#231;&#245;es de Curitiba - Parque Birigui</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=14&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>PR</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=14">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="14" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Centro de Exposi&#231;&#245;es Fiergs</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=15&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>RS</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=15">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="15" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>S&#227;o Paulo Expo </td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=16&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=16">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="16" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Centro FECOMERCIO de Eventos</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=18&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=18">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="18" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>CentroSul</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=19&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SC</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=19">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="19" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>CIETEP</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=20&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>PR</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=20">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="20" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Expo Center Norte</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=22&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=22">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="22" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Expo Trade Pinhais</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=23&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>PR</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=23">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="23" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Expominas</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=25&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>MG</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=25">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="25" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Horto Florestal Mogi Gua&#231;u</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=27&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=27">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="27" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>ITM Expo</td>
+                                         <td class="center">
+                                         
+                                        <a href=" /CMS/AdmLocalidades/Ativar?idlocalidade=29&acao=True" title="Ativar Localidade">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=29">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="29" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Mart Center</td>
+                                         <td class="center">
+                                         
+                                        <a href=" /CMS/AdmLocalidades/Ativar?idlocalidade=30&acao=True" title="Ativar Localidade">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=30">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="30" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Maxi Shopping Jundia&#237; </td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=31&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=31">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="31" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>P&#225;lacio das conven&#231;oes do Anhembi</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=33&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=33">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="33" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Parque das Uvas</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=34&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=34">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="34" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Parque de exposi&#231;&#245;es Tancredo Neves</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=35&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SC</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=35">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="35" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Parque de Exposi&#231;&#245;es da AGRISHOW</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=36&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=36">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="36" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Parque Vila Germanica</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=37&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SC</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=37">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="37" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Pavilh&#227;o da Bienal</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=38&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=38">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="38" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Pavilh&#227;o de Exposi&#231;&#245;es do Parque Anhembi</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=39&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=39">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="39" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Pavilh&#227;o de Exposi&#231;&#245;es Jos&#233; Ijair Conti</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=40&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SC</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=40">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="40" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Pavilh&#227;o Vera</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=41&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=41">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="41" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Pavilh&#227;o da Festa da Uva</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=42&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>RS</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=42">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="42" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Polo Comercial de Caruaru</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=43&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>PE</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=43">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="43" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>P&#243;lo regional de Desenvolvimento Tecnol&#243;gico dos Agroneg&#243;cios do Centro Leste</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=44&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=44">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="44" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Riocentro - Centro de Conven&#231;&#245;es</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=45&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>RJ</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=45">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="45" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Sal&#227;o Nobre de Eventos do CEUNSP</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=46&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=46">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="46" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Siso</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=47&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SC</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=47">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="47" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Centro de Conven&#231;&#245;es Frei Caneca</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=49&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=49">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="49" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Centro de Eventos PRO MAGNO</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=50&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>SP</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=50">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="50" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td> Pavilh&#227;o de Feiras do SEBRAE</td>
+                                         <td class="center">
+                                         <a href="  /CMS/AdmLocalidades/Ativar?idlocalidade=51&acao=False" title="Desativar Localidade">Ativo
+                                         </a>
+                                         </td>
+                                         <td>CE</td>
+                                         <td><a href="/CMS/AdmLocalidades/Cadastrar?idlocalidade=51">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="51" onclick="idExcluir(this)" title="excluir Localidade" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     </tbody>
+                                 </table>
+                             </div>
+                         </div>
+                     </div>
+                     <!-- END EXAMPLE TABLE widget-->
+                 </div>
+             </div>
+
+
+            <!-- END PAGE CONTENT-->         
+         </div>
+         <!-- END PAGE CONTAINER-->
+      </div>
+      <!-- END PAGE -->  
+   </div>
+   <!-- END CONTAINER -->
+   <script type="text/javascript" src="areas/cms/content/assets/uniform/jquery.uniform.min.js"></script>
+   <script type="text/javascript" src="areas/cms/content/assets/data-tables/jquery.dataTables.js"></script>
+   <script type="text/javascript" src="areas/cms/content/assets/data-tables/DT_bootstrap.js"></script>
+   <script src="areas/cms/content/js/editable-table.js"></script>
+   <script src="areas/cms/content/assets/janelaModal.js" type="text/javascript"></script>
+    <link href="areas/cms/content/assets/Modal.css" rel="stylesheet" type="text/css" />
+    <script>
+        jQuery(document).ready(function () {
+            EditableTable.init();
+        });
+   </script>
+
+   <form action="/CMS/AdmLocalidades/Excluir" method="post">
+      
+    <div id="boxes">
+    <div id="Excluir" class="window">
+    <input id="campoId" name="campoId" type="hidden" value="" />
+    Deseja realmente excluir a localidade ?
+   <br /><br />
+   <div id="botoes" style="width: 100px; margin-left: auto; margin-right: auto;">
+    <div class="botaoForm">
+<div class="botEsq"></div>
+<div class="botMeio"><input type="submit" id="Submit" class ="Submit" name="Submit" value="Sim" /></div>
+<div class="botDir"></div>
+</div>
+
+    <div class="botaoForm">
+<div class="botEsq"></div>
+<div class="botMeio"><a href="#" style=" padding-top:3px;" id="btnCancelar" class="menuSub" name="tab">Não</a>
+<script type="text/javascript">
+    $(document).ready(function () {
+        $('#btnCancelar').click(function () {
+            $('#mask, .window').hide();
+            $('#campoId').val('');
+        });
+    });
+</script>
+</div>
+<div class="botDir"></div>
+</div>
+    </div>
+    </div>
+    </div>
+    </form>
+<!-- BEGIN FOOTER -->
+   <div id="footer">
+       2015 - Desenvolvido por <a href="http://www.estudio23.com.br" target="_blank">Estudio23</a>
+   </div>
+   <!-- END FOOTER -->
+
+   <!-- BEGIN JAVASCRIPTS -->
+   <!-- Load javascripts at bottom, this will reduce page load time -->
+   
+   <script src="areas/cms/content/js/jquery.nicescroll.js" type="text/javascript"></script>
+   <script type="text/javascript" src="areas/cms/content/assets/jquery-slimscroll/jquery-ui-1.9.2.custom.min.js"></script>
+   <script type="text/javascript" src="areas/cms/content/assets/jquery-slimscroll/jquery.slimscroll.min.js"></script>
+   <script src="areas/cms/content/assets/fullcalendar/fullcalendar.min.js"></script>
+   <script src="areas/cms/content/assets/bootstrap/js/bootstrap.min.js"></script>
+
+   <!-- ie8 fixes -->
+   <!--[if lt IE 9]>
+   <script src="../../Areas/CMS/Content/js/excanvas.js"></script>
+   <script src="../../Areas/CMS/Content/js/respond.js"></script>
+   <![endif]-->
+
+   <script src="areas/cms/content/assets/jquery-easy-pie-chart/jquery.easy-pie-chart.js" type="text/javascript"></script>
+   <script src="areas/cms/content/js/jquery.sparkline.js" type="text/javascript"></script>
+   <script src="areas/cms/content/assets/chart-master/Chart.js"></script>
+
+   <!--common script for all pages-->
+   <script src="areas/cms/content/js/common-scripts.js"></script>
+
+   <!--script for this page only-->
+
+   <script src="areas/cms/content/js/easy-pie-chart.js"></script>
+   <script src="areas/cms/contentt/js/sparkline-chart.js"></script>
+   <script src="areas/cms/content/js/home-page-calender.js"></script>
+ 
+
+   <!-- END JAVASCRIPTS -->   
+</body>
+<!-- END BODY -->
+</html>

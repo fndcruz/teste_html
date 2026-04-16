@@ -1,0 +1,1074 @@
+
+
+<!DOCTYPE html>
+
+<!--[if IE 8]> <html lang="en" class="ie8"> <![endif]-->
+<!--[if IE 9]> <html lang="en" class="ie9"> <![endif]-->
+<!--[if !IE]><!--> <html lang="pt-br"> <!--<![endif]-->
+<!-- HEAD -->
+
+<head id="ctl00_Head1"><meta charset="utf-8" /><title>
+	
+		Administração GAMATHI TCMA - Feiras
+
+</title>
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+<meta name="description" />
+<meta content="Mosaddek" name="author" />
+
+<link href="areas/cms/content/assets/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+<link href="areas/cms/content/assets/bootstrap/css/bootstrap-responsive.min.css" rel="stylesheet" />
+<link href="areas/cms/content/assets/bootstrap/css/bootstrap-fileupload.css" rel="stylesheet" />
+<link href="areas/cms/content/assets/font-awesome/css/font-awesome.css" rel="stylesheet" />
+<link href="areas/cms/content/css/style.css" rel="stylesheet" />
+<link href="areas/cms/content/css/style-responsive.css" rel="stylesheet" />
+<link href="areas/cms/content/css/style-default.css" rel="stylesheet" />
+
+   <script src="areas/cms/content/js/jquery-1.8.3.min.js"></script>
+
+</head>
+<!--  HEAD -->
+<body class="fixed-top">
+   <!-- BEGIN HEADER -->
+   <div id="header" class="navbar navbar-inverse navbar-fixed-top">
+       <!-- BEGIN TOP NAVIGATION BAR -->
+       <div class="navbar-inner">
+           <div class="container-fluid">
+               <!--BEGIN SIDEBAR TOGGLE-->
+               <div class="sidebar-toggle-box hidden-phone">
+                   <div class="icon-reorder"></div>
+               </div>
+               <!--END SIDEBAR TOGGLE-->
+               <!-- BEGIN LOGO -->
+              
+              
+               <!-- END LOGO -->
+               <!-- BEGIN RESPONSIVE MENU TOGGLER -->
+               <a class="btn btn-navbar collapsed" id="main_menu_trigger" data-toggle="collapse" data-target=".nav-collapse">
+                   <span class="icon-bar"></span>
+                   <span class="icon-bar"></span>
+                   <span class="icon-bar"></span>
+                   <span class="arrow"></span>
+               </a>
+               <!-- END RESPONSIVE MENU TOGGLER -->
+               <div id="top_menu" class="nav notify-row">
+                   <!-- BEGIN NOTIFICATION -->
+                   <ul class="nav top-menu">
+                       <!-- BEGIN USER LOGIN DROPDOWN -->
+                       <div class="top-nav ">
+                   <ul class="nav pull-right top-menu" >
+                       <li class="dropdown">
+                           <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                               <span class="username"></span>
+                               <b class="caret"></b>
+                           </a>
+                           <ul class="dropdown-menu extended logout">
+                               <li><a href="#"><i class="icon-cog"></i> Meu dados</a></li>
+                               <li><a href="#"><i class="icon-key"></i> Sair</a></li>
+                           </ul>
+                       </li>
+                       <!-- END USER LOGIN DROPDOWN -->
+                   </ul>
+                       <!-- END USER LOGIN DROPDOWN -->
+                   </ul>
+                   <!-- END TOP NAVIGATION MENU -->
+               </div>
+                   <!-- END TOP NAVIGATION MENU -->
+               </div>
+           </div>
+       </div>
+       <!-- END TOP NAVIGATION BAR -->
+   </div>
+   <!-- END HEADER -->
+        
+
+
+
+ 
+   
+    <script type="text/javascript">
+        function idExcluir(campo) {
+            var _id = $(campo).attr('rel');
+            $('#campoId').val(_id);
+        }
+    </script>
+    <!-- BEGIN CONTAINER -->
+   <div id="container" class="row-fluid">
+      <!-- BEGIN SIDEBAR -->
+      <div class="sidebar-scroll">
+        <div id="sidebar" class="nav-collapse collapse">
+
+         <!-- BEGIN RESPONSIVE QUICK SEARCH FORM -->
+         <div class="navbar-inverse">
+            <form class="navbar-search visible-phone">
+               <input type="text" class="search-query" placeholder="Search" />
+            </form>
+         </div>
+         <!-- END RESPONSIVE QUICK SEARCH FORM -->
+        
+<!-- BEGIN SIDEBAR MENU -->
+          <ul class="sidebar-menu">
+              <li class="sub-menu active">
+                  <a class="" href="admin.html">
+                      <i class="icon-dashboard"></i>
+                      <span>Painel</span>
+                  </a>
+              </li>
+               <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class="icon-book"></i>
+                      <span>Notícias</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                  <li><a class="" href="noticias.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_noticias.html">Cadastrar</a></li>
+                  </ul>
+              </li>
+              <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class="icon-book"></i>
+                      <span>Clientes</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                  <li><a class="" href="clientes.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_clientes.html">Cadastrar</a></li>
+                  <li><a class="" href="imp_clientes.html">Importar</a></li>
+                  </ul>
+              </li>
+               <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class="icon-book"></i>
+                      <span>Feiras</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                    <li><a class="" href="feiras.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_feiras.html">Cadastrar</a></li>
+                  </ul>
+              </li>
+               <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class="icon-book"></i>
+                      <span>Produtos</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                    <li><a class="" href="produtos.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_produtos.html">Cadastrar</a></li>
+                  <li><a class="" href="imp_produtos.html">Importar</a></li>
+                  </ul>
+              </li>
+             
+              <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class="icon-reorder"></i>
+                      <span>Promotoras</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                       <li><a class="" href="promotoras.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_promotora.html">Cadastrar</a></li>
+                  </ul>
+              </li>
+               <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class="icon-file-alt"></i>
+                      <span>Localidade</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                       <li><a class="" href="locais.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_locais.html">Cadastrar</a></li>
+                  </ul>
+              </li>
+
+
+              <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class=" icon-tag"></i>
+                      <span>Banner</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                        <li><a class="" href="banners.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_banners.html">Cadastrar</a></li>
+                  </ul>
+              </li>
+               <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class=" icon-tag"></i>
+                      <span>Catalogos</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                       
+                         <li><a class="" href="catalogos.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_catalogos.html">Cadastrar</a></li>
+                     
+                  </ul>
+              </li>
+                 <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class=" icon-tag"></i>
+                      <span>Patrocinadores</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                       
+                         <li><a class="" href="patrocinador.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_patrocinador.html">Cadastrar</a></li>
+                     
+                  </ul>
+              </li>
+              
+               <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class="icon-cogs"></i>
+                      <span>FAQ</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                      <li><a class="" href="faq.html">Listar</a></li>
+                      <li><a class="" href="cad_faq.html">Cadastrar</a></li>
+                  </ul>
+              </li>
+                
+               <li class="sub-menu">
+                  <a href="javascript:;" class="">
+                      <i class="icon-cogs"></i>
+                      <span>Usuários</span>
+                      <span class="arrow"></span>
+                  </a>
+                  <ul class="sub">
+                            <li><a class="" href="usuario.html">Lista tudo</a></li>
+                  <li><a class="" href="cad_usuario.html">Cadastrar</a></li>
+                  </ul>
+              </li>
+          </ul>
+         <!-- END SIDEBAR MENU -->
+
+      </div>
+      </div>
+      <!-- END SIDEBAR -->
+      <!-- BEGIN PAGE -->  
+      <div id="main-content">
+         <!-- BEGIN PAGE CONTAINER-->
+         <div class="container-fluid">
+            <!-- BEGIN PAGE HEADER-->   
+            <div class="row-fluid">
+               <div class="span12">
+                  
+                  <!-- BEGIN PAGE TITLE & BREADCRUMB-->
+                   <h3 class="page-title">
+                     Feiras
+                   </h3>
+                  <!-- <ul class="breadcrumb">
+                       <li>Texto                     
+                           <span class="divider">/</span>
+                       </li>
+                       <li>Texto
+                           <span class="divider">/</span>
+                       </li>
+                   </ul-->
+
+                   <!-- END PAGE TITLE & BREADCRUMB-->
+               </div>
+            </div>
+            <!-- END PAGE HEADER-->
+            <!-- BEGIN PAGE CONTENT-->
+            <div class="row-fluid">
+               
+            </div>
+   <div class="row-fluid">
+                 <div class="span12">
+                     <!-- BEGIN EXAMPLE TABLE widget-->
+                     <div class="widget green">
+                         <div class="widget-title">
+                             <h4><i class="icon-reorder"></i>Fechar menu lateral</h4>
+                         </div>
+                         <div class="widget-body">
+                             <div>
+                                 <div class="space15"></div>
+                                 <table class="table table-striped table-hover table-bordered" id="editable-sample">
+                                     <thead>
+                                     <tr>
+                                         <th>Nome</th>
+                                         <th>Promotora</th>
+                                         <th>Local</th>
+                                         <th>Vincular produto</th>
+                                         <th>Ver produto</th>
+                                         <th>Vincular Cliente</th>
+                                         <th>Ver Clientes</th>
+                                         <th>Data</th>
+                                         <th>Data Fechamento</th>
+                                         <th>Ativo</th>
+                                         <th>Liberar Edição</th>
+                                         <th>Exportar</th>
+                                         <th>Editar</th>
+                                         <th>Deletar</th>
+                                     </tr>
+                                     </thead>
+                                     <tbody>
+                                      
+                                     <tr class="">
+                                         <td>AGRESTE TEX 20166</td>
+
+                                          <td>AM3
+                                                </td>
+                                          <td>Expominas
+                                                </td>
+                                             <td><a href="#" title="Vincular produto">Vincular</a></td>
+                                           <td><a href="#" title="Ver produto">ver</a></td>
+                                         <td><a href="#" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href="#" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>21/08/2018 - 22/08/2018</td>
+                                          <td>17/08/2018</td>
+                                         <td class="center">
+                                         
+                                        <a href="#" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         <a href="#" title="Bloquear Edição">Liberado
+                                         </a>
+                                         </td>
+                                         <td><a href="#">Exportar</a></td>
+                                         <td><a href="#">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="7" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>FEBRATEX</td>
+
+                                          <td>FCEM FEIRAS E EVENTOS
+                                                </td>
+                                          <td>Parque Vila Germanica
+                                                </td>
+                                             <td><a href="#" title="Vincular produto">Vincular</a></td>
+                                           <td><a href="#" title="Ver produto">ver</a></td>
+                                         <td><a href="#" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href="#" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>09/08/2016 - 12/08/2016</td>
+                                          <td>01/06/2016</td>
+                                         <td class="center">
+                                         
+                                        <a href="#" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href="#" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="#">Exportar</a></td>
+                                         <td><a href="#">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="9" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>INTERPLAST</td>
+
+                                          <td>MESSE BRASIL
+                                                </td>
+                                          <td>Expoville
+                                                </td>
+                                             <td><a href="#" title="Vincular produto">Vincular</a></td>
+                                           <td><a href="#" title="Ver produto">ver</a></td>
+                                         <td><a href="#" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href="#" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>14/08/2016 - 17/08/2016</td>
+                                          <td>01/07/2016</td>
+                                         <td class="center">
+                                         
+                                        <a href="#" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href="#" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="#">Exportar</a></td>
+                                         <td><a href="#">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="11" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>METAL MINERA&#199;&#195;O 2016</td>
+
+                                          <td>MESSE BRASIL
+                                                </td>
+                                          <td>Expoville
+                                                </td>
+                                             <td><a href="#" title="Vincular produto">Vincular</a></td>
+                                           <td><a href="#" title="Ver produto">ver</a></td>
+                                         <td><a href="#" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href="#" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>21/06/2016 - 24/06/2016</td>
+                                          <td>04/08/2016</td>
+                                         <td class="center">
+                                         
+                                        <a href="#" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href="#" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="#">Exportar</a></td>
+                                         <td><a href="#">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="13" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>INFRAPORTOS Sulamerica</td>
+
+                                          <td>UBM BRAZIL
+                                                </td>
+                                          <td>Transam&#233;rica Expo Center
+                                                </td>
+                                             <td><a href="#" title="Vincular produto">Vincular</a></td>
+                                           <td><a href="#" title="Ver produto">ver</a></td>
+                                         <td><a href="#" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href="#" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>04/05/2016 - 04/07/2016</td>
+                                          <td>04/08/2016</td>
+                                         <td class="center">
+                                         
+                                        <a href="#" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href="#" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="#">Exportar</a></td>
+                                         <td><a href="#">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="15" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>INTERMODAL</td>
+
+                                          <td>UBM BRAZIL
+                                                </td>
+                                          <td>Transam&#233;rica Expo Center
+                                                </td>
+                                             <td><a href="#" title="Vincular produto">Vincular</a></td>
+                                           <td><a href="#" title="Ver produto">ver</a></td>
+                                         <td><a href="#" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href="#" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>09/05/2017 - 13/05/2017</td>
+                                          <td>08/04/2017</td>
+                                         <td class="center">
+                                         
+                                        <a href="#" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href="#" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="#">Exportar</a></td>
+                                         <td><a href="#">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="16" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>FORM&#211;BILE 2016</td>
+
+                                          <td>INFORMA GROUP
+                                                </td>
+                                          <td>Pavilh&#227;o de Exposi&#231;&#245;es do Parque Anhembi
+                                                </td>
+                                             <td><a href="#" title="Vincular produto">Vincular</a></td>
+                                           <td><a href="#" title="Ver produto">ver</a></td>
+                                         <td><a href="#" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href="#" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>26/07/2016 - 29/07/2016</td>
+                                          <td>21/06/2016</td>
+                                         <td class="center">
+                                         
+                                        <a href="#" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href="#" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="#">Exportar</a></td>
+                                         <td><a href="#">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="18" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>FEIMEC 2016</td>
+
+                                          <td>INFORMA GROUP
+                                                </td>
+                                          <td></td>
+                                             <td><a href="#" title="Vincular produto">Vincular</a></td>
+                                           <td><a href="#" title="Ver produto">ver</a></td>
+                                         <td><a href="#" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href="#" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>08/05/2017 - 12/05/2017</td>
+                                          <td>01/03/2017</td>
+                                         <td class="center">
+                                         
+                                        <a href="#" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href="#" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="#">Exportar</a></td>
+                                         <td><a href="#">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="21" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>EUROMOLD 2016</td>
+
+                                          <td>MESSE BRASIL
+                                                </td>
+                                          <td>Expoville
+                                                </td>
+                                             <td><a href="#" title="Vincular produto">Vincular</a></td>
+                                           <td><a href="#" title="Ver produto">ver</a></td>
+                                         <td><a href="#" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href="#" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>16/08/2016 - 19/08/2016</td>
+                                          <td>04/08/2016</td>
+                                         <td class="center">
+                                         
+                                        <a href="#" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href="#" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="#">Exportar</a></td>
+                                         <td><a href="#">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="22" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>METALURGIA</td>
+
+                                          <td>MESSE BRASIL
+                                                </td>
+                                          <td>Expoville
+                                                </td>
+                                             <td><a href="#" title="Vincular produto">Vincular</a></td>
+                                           <td><a href="#" title="Ver produto">ver</a></td>
+                                         <td><a href="#" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href="#" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>13/09/2016 - 16/09/2016</td>
+                                          <td>04/08/2016</td>
+                                         <td class="center">
+                                         
+                                        <a href="#" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href="#" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="#">Exportar</a></td>
+                                         <td><a href="#">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="23" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>MARINTEC SOUTH AMERICA</td>
+
+                                          <td>UBM BRAZIL
+                                                </td>
+                                          <td>Centro de Conven&#231;&#245;es Sul America
+                                                </td>
+                                             <td><a href="#" title="Vincular produto">Vincular</a></td>
+                                           <td><a href="#" title="Ver produto">ver</a></td>
+                                         <td><a href="#" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href="#" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>15/08/2017 - 17/08/2017</td>
+                                          <td>27/07/2017</td>
+                                         <td class="center">
+                                         
+                                        <a href="#" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href="#" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="#">Exportar</a></td>
+                                         <td><a href="#">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="24" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>POWERGRID 2016</td>
+
+                                          <td></td>
+                                          <td></td>
+                                             <td><a href="#" title="Vincular produto">Vincular</a></td>
+                                           <td><a href="#" title="Ver produto">ver</a></td>
+                                         <td><a href="#" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href="#" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>13/09/2016 - 16/09/2016</td>
+                                          <td>09/11/2016</td>
+                                         <td class="center">
+                                         
+                                        <a href="#" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href="#" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="#">Exportar</a></td>
+                                         <td><a href="#">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="25" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>PL&#193;STICO BRASIL</td>
+
+                                          <td>INFORMA GROUP
+                                                </td>
+                                          <td>S&#227;o Paulo Expo 
+                                                </td>
+                                             <td><a href="#" title="Vincular produto">Vincular</a></td>
+                                           <td><a href="#" title="Ver produto">ver</a></td>
+                                         <td><a href="#" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href="#" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>20/03/2017 - 24/03/2017</td>
+                                          <td>27/02/2017</td>
+                                         <td class="center">
+                                         
+                                        <a href="#" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         <a href="#" title="Bloquear Edição">Liberado
+                                         </a>
+                                         </td>
+                                         <td><a href="#">Exportar</a></td>
+                                         <td><a href="#">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="26" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>AGRISHOW 2017</td>
+
+                                          <td>INFORMA GROUP
+                                                </td>
+                                          <td>Parque de Exposi&#231;&#245;es da AGRISHOW
+                                                </td>
+                                             <td><a href="#" title="Vincular produto">Vincular</a></td>
+                                           <td><a href="#" title="Ver produto">ver</a></td>
+                                         <td><a href="#" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href="#" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>01/05/2017 - 05/05/2017</td>
+                                          <td>29/03/2017</td>
+                                         <td class="center">
+                                         
+                                        <a href="#" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href="#" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="#">Exportar</a></td>
+                                         <td><a href="#">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="27" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>EXPOMAFE 2017</td>
+
+                                          <td>INFORMA GROUP
+                                                </td>
+                                          <td>S&#227;o Paulo Expo 
+                                                </td>
+                                             <td><a href=" /CMS/AdmVincular?idfeira=28" title="Vincular produto">Vincular</a></td>
+                                           <td><a href=" /CMS/AdmVincular/VerProdutosFeira?idfeira=28" title="Ver produto">ver</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VincularCliente?idfeira=28" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VerClintesFeira?idfeira=28" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>09/05/2017 - 13/05/2017</td>
+                                          <td>21/04/2017</td>
+                                         <td class="center">
+                                         
+                                        <a href=" /CMS/AdmFeiras/Ativar?idfeira=28&acao=True" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href=" /CMS/AdmFeiras/Liberar?idfeira=28&acao=True" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="/CMS/AdmExportar?idfeira=28">Exportar</a></td>
+                                         <td><a href="/CMS/AdmFeiras/Cadastrar?idfeira=28">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="28" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>TECNOT&#202;XTIL FINTT FEBRAT&#202;XTIL</td>
+
+                                          <td>FCEM FEIRAS E EVENTOS
+                                                </td>
+                                          <td>Pavilh&#227;o de Exposi&#231;&#245;es do Parque Anhembi
+                                                </td>
+                                             <td><a href=" /CMS/AdmVincular?idfeira=29" title="Vincular produto">Vincular</a></td>
+                                           <td><a href=" /CMS/AdmVincular/VerProdutosFeira?idfeira=29" title="Ver produto">ver</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VincularCliente?idfeira=29" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VerClintesFeira?idfeira=29" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>25/04/2017 - 28/04/2017</td>
+                                          <td>09/04/2017</td>
+                                         <td class="center">
+                                         
+                                        <a href=" /CMS/AdmFeiras/Ativar?idfeira=29&acao=True" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         <a href="  /CMS/AdmFeiras/Liberar?idfeira=29&acao=False" title="Bloquear Edição">Liberado
+                                         </a>
+                                         </td>
+                                         <td><a href="/CMS/AdmExportar?idfeira=29">Exportar</a></td>
+                                         <td><a href="/CMS/AdmFeiras/Cadastrar?idfeira=29">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="29" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>INTERMACH 2017</td>
+
+                                          <td>MESSE BRASIL
+                                                </td>
+                                          <td>Expoville
+                                                </td>
+                                             <td><a href=" /CMS/AdmVincular?idfeira=30" title="Vincular produto">Vincular</a></td>
+                                           <td><a href=" /CMS/AdmVincular/VerProdutosFeira?idfeira=30" title="Ver produto">ver</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VincularCliente?idfeira=30" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VerClintesFeira?idfeira=30" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>12/09/2017 - 15/09/2017</td>
+                                          <td>23/08/2017</td>
+                                         <td class="center">
+                                         <a href="/CMS/AdmFeiras/Ativar?idfeira=30&acao=False" title="Desativar Feira">Ativo
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href=" /CMS/AdmFeiras/Liberar?idfeira=30&acao=True" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="/CMS/AdmExportar?idfeira=30">Exportar</a></td>
+                                         <td><a href="/CMS/AdmFeiras/Cadastrar?idfeira=30">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="30" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>HOSPITALAR 2017</td>
+
+                                          <td>UBM BRAZIL
+                                                </td>
+                                          <td>Expo Center Norte
+                                                </td>
+                                             <td><a href=" /CMS/AdmVincular?idfeira=31" title="Vincular produto">Vincular</a></td>
+                                           <td><a href=" /CMS/AdmVincular/VerProdutosFeira?idfeira=31" title="Ver produto">ver</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VincularCliente?idfeira=31" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VerClintesFeira?idfeira=31" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>16/05/2017 - 19/05/2017</td>
+                                          <td>10/03/2017</td>
+                                         <td class="center">
+                                         
+                                        <a href=" /CMS/AdmFeiras/Ativar?idfeira=31&acao=True" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href=" /CMS/AdmFeiras/Liberar?idfeira=31&acao=True" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="/CMS/AdmExportar?idfeira=31">Exportar</a></td>
+                                         <td><a href="/CMS/AdmFeiras/Cadastrar?idfeira=31">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="31" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>CONCRETE SHOW 2017</td>
+
+                                          <td>UBM BRAZIL
+                                                </td>
+                                          <td>S&#227;o Paulo Expo 
+                                                </td>
+                                             <td><a href=" /CMS/AdmVincular?idfeira=32" title="Vincular produto">Vincular</a></td>
+                                           <td><a href=" /CMS/AdmVincular/VerProdutosFeira?idfeira=32" title="Ver produto">ver</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VincularCliente?idfeira=32" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VerClintesFeira?idfeira=32" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>23/08/2017 - 25/08/2017</td>
+                                          <td>01/08/2017</td>
+                                         <td class="center">
+                                         
+                                        <a href=" /CMS/AdmFeiras/Ativar?idfeira=32&acao=True" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         <a href="  /CMS/AdmFeiras/Liberar?idfeira=32&acao=False" title="Bloquear Edição">Liberado
+                                         </a>
+                                         </td>
+                                         <td><a href="/CMS/AdmExportar?idfeira=32">Exportar</a></td>
+                                         <td><a href="/CMS/AdmFeiras/Cadastrar?idfeira=32">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="32" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>Serigrafia SIGN FutureTEXTIL</td>
+
+                                          <td>INFORMA GROUP
+                                                </td>
+                                          <td>Expo Center Norte
+                                                </td>
+                                             <td><a href=" /CMS/AdmVincular?idfeira=33" title="Vincular produto">Vincular</a></td>
+                                           <td><a href=" /CMS/AdmVincular/VerProdutosFeira?idfeira=33" title="Ver produto">ver</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VincularCliente?idfeira=33" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VerClintesFeira?idfeira=33" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>12/07/2017 - 15/07/2017</td>
+                                          <td>30/08/2017</td>
+                                         <td class="center">
+                                         
+                                        <a href=" /CMS/AdmFeiras/Ativar?idfeira=33&acao=True" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href=" /CMS/AdmFeiras/Liberar?idfeira=33&acao=True" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="/CMS/AdmExportar?idfeira=33">Exportar</a></td>
+                                         <td><a href="/CMS/AdmFeiras/Cadastrar?idfeira=33">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="33" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>MAQUINTEX 2017</td>
+
+                                          <td>FCEM FEIRAS E EVENTOS
+                                                </td>
+                                          <td>Centro de Conven&#231;&#245;es do Cear&#225;
+                                                </td>
+                                             <td><a href=" /CMS/AdmVincular?idfeira=34" title="Vincular produto">Vincular</a></td>
+                                           <td><a href=" /CMS/AdmVincular/VerProdutosFeira?idfeira=34" title="Ver produto">ver</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VincularCliente?idfeira=34" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VerClintesFeira?idfeira=34" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>03/08/2017 - 06/08/2017</td>
+                                          <td>10/09/2017</td>
+                                         <td class="center">
+                                         
+                                        <a href=" /CMS/AdmFeiras/Ativar?idfeira=34&acao=True" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href=" /CMS/AdmFeiras/Liberar?idfeira=34&acao=True" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="/CMS/AdmExportar?idfeira=34">Exportar</a></td>
+                                         <td><a href="/CMS/AdmFeiras/Cadastrar?idfeira=34">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="34" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>LABEL LATINOAMERICA 2017</td>
+
+                                          <td>AM3
+                                                </td>
+                                          <td>Centro de Eventos PRO MAGNO
+                                                </td>
+                                             <td><a href=" /CMS/AdmVincular?idfeira=36" title="Vincular produto">Vincular</a></td>
+                                           <td><a href=" /CMS/AdmVincular/VerProdutosFeira?idfeira=36" title="Ver produto">ver</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VincularCliente?idfeira=36" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VerClintesFeira?idfeira=36" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>21/08/2017 - 23/08/2017</td>
+                                          <td>08/08/2017</td>
+                                         <td class="center">
+                                         
+                                        <a href=" /CMS/AdmFeiras/Ativar?idfeira=36&acao=True" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href=" /CMS/AdmFeiras/Liberar?idfeira=36&acao=True" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="/CMS/AdmExportar?idfeira=36">Exportar</a></td>
+                                         <td><a href="/CMS/AdmFeiras/Cadastrar?idfeira=36">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="36" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+                                     <tr class="">
+                                         <td>ELETROMETALMEC&#194;NICA</td>
+
+                                          <td></td>
+                                          <td></td>
+                                             <td><a href=" /CMS/AdmVincular?idfeira=37" title="Vincular produto">Vincular</a></td>
+                                           <td><a href=" /CMS/AdmVincular/VerProdutosFeira?idfeira=37" title="Ver produto">ver</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VincularCliente?idfeira=37" title="Vincular cliente">Vincular</a></td>
+                                         <td><a href=" /CMS/AdmVincular/VerClintesFeira?idfeira=37" title="Vincular cliente">ver</a></td>
+                                                                                  
+                                          <td>06/03/2018 - 09/03/2018</td>
+                                          <td>21/04/2018</td>
+                                         <td class="center">
+                                         
+                                        <a href=" /CMS/AdmFeiras/Ativar?idfeira=37&acao=True" title="Ativar Feira">Bloqueado
+                                         </a>
+                                         </td>
+                                           <td class="center">
+                                         
+                                        <a href=" /CMS/AdmFeiras/Liberar?idfeira=37&acao=True" title="Liberar Edição">Bloqueado
+                                         </a>
+                                         </td>
+                                         <td><a href="/CMS/AdmExportar?idfeira=37">Exportar</a></td>
+                                         <td><a href="/CMS/AdmFeiras/Cadastrar?idfeira=37">Editar</a></td>
+                                         <td><a  href="#Excluir" rel="37" onclick="idExcluir(this)" title="excluir banner" name="modal">Deletar</a></td>
+                                     </tr>
+                                     
+
+                                     
+                                   </tbody>
+                                 </table>
+                             </div>
+                         </div>
+                     </div>
+                     <!-- END EXAMPLE TABLE widget-->
+                 </div>
+             </div>
+
+
+            <!-- END PAGE CONTENT-->         
+         </div>
+         <!-- END PAGE CONTAINER-->
+      </div>
+      <!-- END PAGE -->  
+   </div>
+   <!-- END CONTAINER -->
+   <script type="text/javascript" src="areas/cms/content/assets/uniform/jquery.uniform.min.js"></script>
+   <script type="text/javascript" src="areas/cms/content/assets/data-tables/jquery.dataTables.js"></script>
+   <script type="text/javascript" src="areas/cms/content/assets/data-tables/DT_bootstrap.js"></script>
+   <script src="areas/cms/content/js/editable-table.js"></script>
+   <script src="areas/cms/content/assets/janelaModal.js" type="text/javascript"></script>
+    <link href="areas/cms/content/assets/Modal.css" rel="stylesheet" type="text/css" />
+    <script>
+        jQuery(document).ready(function () {
+            EditableTable.init();
+        });
+   </script>
+
+   <form action="/CMS/AdmFeiras/Excluir" method="post">
+      
+    <div id="boxes">
+    <div id="Excluir" class="window">
+    <input id="campoId" name="campoId" type="hidden" value="" />
+    Deseja realmente excluir a feira ?
+   <br /><br />
+   <div id="botoes" style="width: 100px; margin-left: auto; margin-right: auto;">
+    <div class="botaoForm">
+<div class="botEsq"></div>
+<div class="botMeio"><input type="submit" id="Submit" class ="Submit" name="Submit" value="Sim" /></div>
+<div class="botDir"></div>
+</div>
+
+    <div class="botaoForm">
+<div class="botEsq"></div>
+<div class="botMeio"><a href="#" style=" padding-top:3px;" id="btnCancelar" class="menuSub" name="tab">Não</a>
+<script type="text/javascript">
+    $(document).ready(function () {
+        $('#btnCancelar').click(function () {
+            $('#mask, .window').hide();
+            $('#campoId').val('');
+        });
+    });
+</script>
+</div>
+<div class="botDir"></div>
+</div>
+    </div>
+    </div>
+    </div>
+    </form>
+<!-- BEGIN FOOTER -->
+   <div id="footer">
+                     2015 - Desenvolvido por <a href="#" target="_blank">ZxY</a>
+   </div>
+   <!-- END FOOTER -->
+
+   <!-- BEGIN JAVASCRIPTS -->
+   <!-- Load javascripts at bottom, this will reduce page load time -->
+   
+   <script src="areas/cMS/content/js/jquery.nicescroll.js" type="text/javascript"></script>
+   <script type="text/javascript" src="areas/cms/content/assets/jquery-slimscroll/jquery-ui-1.9.2.custom.min.js"></script>
+   <script type="text/javascript" src="areas/cms/content/assets/jquery-slimscroll/jquery.slimscroll.min.js"></script>
+   <script src="areas/cms/content/assets/fullcalendar/fullcalendar.min.js"></script>
+   <script src="areas/cms/Content/assets/bootstrap/js/bootstrap.min.js"></script>
+
+   <!-- ie8 fixes -->
+   <!--[if lt IE 9]>
+   <script src="../../Areas/CMS/Content/js/excanvas.js"></script>
+   <script src="../../Areas/CMS/Content/js/respond.js"></script>
+   <![endif]-->
+
+   <script src="areas/cms/cContent/assets/jquery-easy-pie-chart/jquery.easy-pie-chart.js" type="text/javascript"></script>
+   <script src="areas/cms/content/js/jquery.sparkline.js" type="text/javascript"></script>
+   <script src="areas/cms/content/assets/chart-master/Chart.js"></script>
+
+   <!--common script for all pages-->
+   <script src="areas/cms/content/js/common-scripts.js"></script>
+
+   <!--script for this page only-->
+   
+   <script src="areas/cms/content/js/easy-pie-chart.js"></script>
+   <script src="areas/cms/content/js/sparkline-chart.js"></script>
+   <script src="areas/cms/content/js/home-page-calender.js"></script>
+ 
+
+   <!-- END JAVASCRIPTS -->   
+</body>
+<!-- END BODY -->
+</html>
